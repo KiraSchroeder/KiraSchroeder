@@ -10,6 +10,13 @@
 - 🐧 **Setup:** Linux Mint, VSCode, Git
 - 📜 **Certified:** Scrum, Team-building
 
+## INTERESTED IN
+
+- Game Development
+- Fullstack Development
+- Desktop Application
+- Utility or Automation Tools
+
 ## STACK
 
 <img src="https://skillicons.dev/icons?i=py,java,cs,rust,js,html,css,git,vscode,linux&theme=dark&perline=10" alt="Tech icons" />
