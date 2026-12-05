@@ -1,71 +1,62 @@
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:0d0d0d,70:4a0808,100:E10600&text=KIRA_SCHROEDER&fontColor=e8e8e8&fontSize=48&fontAlign=27&fontAlignY=42&desc=IT%20in%20Multimedia%20::%20Linux%20::%20Code&descSize=16&descAlign=27&descAlignY=66" alt="Kira Schroeder" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0d0d,60:5c0a0a,100:E10600&text=KIRA%20SCHROEDER&fontColor=e8e8e8&fontSize=56&fontAlignY=38&desc=Game%20Development%20%7C%20Information%20Technology%20in%20Multimedia&descSize=18&descAlignY=58&animation=fadeIn" alt="Kira Schroeder header" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=2800&pause=900&color=E10600&center=false&vCenter=true&width=560&lines=%3E+IT+in+Multimedia+student;%3E+Python+%7C+Java+%7C+C%23+%7C+Rust;%3E+Scrum+%2B+teamwork;%3E+running+Linux+Mint" alt="Typing intro" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=2800&pause=900&color=E10600&center=true&vCenter=true&width=640&lines=Game+Development+student;Python+%C2%B7+Java+%C2%B7+C%23+%C2%B7+Rust;Scrum+certified+%C2%B7+Team-building+certified;Turning+noise+into+playable+code" alt="Typing intro" />
+<img src="https://komarev.com/ghpvc/?username=KiraSchroeder&label=VISITORS&color=E10600&style=flat-square" alt="Visitor counter" />
 
-<br><br>
+▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄
 
-<a href="mailto:kira.schroeder.office@gmail.com"><img src="https://img.shields.io/badge/CONTACT-kira.schroeder.office%40gmail.com-E10600?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d0d" alt="Email" /></a>
-<a href="https://github.com/KiraSchroeder?tab=followers"><img src="https://img.shields.io/github/followers/KiraSchroeder?style=for-the-badge&logo=github&color=E10600&labelColor=0d0d0d" alt="Followers" /></a>
+## ░▒▓ ABOUT_ME.EXE
 
-</div>
+```bash
+kira@mint:~$ whoami
+kira_schroeder
 
-<br>
+kira@mint:~$ cat status.txt
+studying   : Game Development (IT in Multimedia)
+os         : Linux Mint
+editor     : VSCode
+versioning : Git
+sql        : Oracle SQL
+certs      : Scrum, Team-building
+mail       : kira.schroeder.office@gmail.com
 
-## ▌ ABOUT
+kira@mint:~$ _
+```
 
-I study **Game Development** (Information Technology in Multimedia).
-I build things in several languages, work in teams with Scrum, and like turning ideas into things you can actually play and run.
+▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄
 
-<br>
-
-## ▌ ARSENAL
-
-<div align="center">
+## ░▒▓ SKILLS.DLL
 
 <img src="https://skillicons.dev/icons?i=py,java,cs,rust,js,html,css,git,vscode,linux&theme=dark&perline=10" alt="Tech icons" />
 
-<br><br>
+<img src="https://img.shields.io/badge/Oracle%20SQL-E10600?style=flat-square&logo=oracle&logoColor=white&labelColor=0d0d0d" alt="Oracle SQL" />
+<img src="https://img.shields.io/badge/Linux%20Mint-E10600?style=flat-square&logo=linuxmint&logoColor=white&labelColor=0d0d0d" alt="Linux Mint" />
+<img src="https://img.shields.io/badge/Scrum-certified-E10600?style=flat-square&labelColor=0d0d0d" alt="Scrum" />
+<img src="https://img.shields.io/badge/Team--building-certified-E10600?style=flat-square&labelColor=0d0d0d" alt="Team-building" />
 
-<img src="https://img.shields.io/badge/Linux%20Mint-E10600?style=for-the-badge&logo=linuxmint&logoColor=white&labelColor=0d0d0d" alt="Linux Mint" />
-<img src="https://img.shields.io/badge/Oracle%20SQL-E10600?style=for-the-badge&logo=oracle&logoColor=white&labelColor=0d0d0d" alt="Oracle SQL" />
-<img src="https://img.shields.io/badge/Scrum-Certified-E10600?style=for-the-badge&labelColor=0d0d0d" alt="Scrum certificate" />
-<img src="https://img.shields.io/badge/Team--building-Certified-E10600?style=for-the-badge&labelColor=0d0d0d" alt="Team-building certificate" />
+▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄
 
-</div>
+## ░▒▓ STATS.LOG
 
-<br>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=KiraSchroeder&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=E10600&text_color=cfcfcf&icon_color=E10600&ring_color=E10600&include_all_commits=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KiraSchroeder&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=E10600&text_color=cfcfcf" alt="Top languages" />
 
-## ▌ STATS
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=KiraSchroeder&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=E10600&text_color=cfcfcf&icon_color=E10600&ring_color=E10600&include_all_commits=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KiraSchroeder&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=E10600&text_color=cfcfcf" alt="Top languages" />
-
-<br>
-
-<img height="170" src="https://streak-stats.demolab.com/?user=KiraSchroeder&hide_border=true&background=0d0d0d&ring=E10600&fire=E10600&currStreakNum=cfcfcf&sideNums=cfcfcf&currStreakLabel=E10600&sideLabels=cfcfcf&dates=7a7a7a" alt="Streak stats" />
-
-<br>
+<img height="165" src="https://streak-stats.demolab.com/?user=KiraSchroeder&hide_border=true&background=0d0d0d&ring=E10600&fire=E10600&currStreakNum=cfcfcf&sideNums=cfcfcf&currStreakLabel=E10600&sideLabels=cfcfcf&dates=7a7a7a" alt="Streak stats" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=KiraSchroeder&bg_color=0d0d0d&color=cfcfcf&line=E10600&point=ffffff&area=true&area_color=E10600&hide_border=true" alt="Contribution graph" />
 
-</div>
+▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄▀▄
 
-<br>
+## ░▒▓ CONTACT.TXT
+
+<a href="mailto:kira.schroeder.office@gmail.com"><img src="https://img.shields.io/badge/MAIL-kira.schroeder.office%40gmail.com-E10600?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d0d" alt="Email" /></a>
 
 <!--
-## ▌ FEATURED PROJECTS
-Add your projects here once they're ready, for example:
+## ░▒▓ PROJECTS.ZIP
 | Project | What it is | Stack |
 |---|---|---|
 | [Name](https://github.com/KiraSchroeder/repo) | One-line description | Rust |
 -->
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:E10600,60:5c0a0a,100:0d0d0d&section=footer" alt="footer" />
-
-</div>
+<sub>best viewed at 1024x768 :: last updated 2026 :: [ ESC ] to exit</sub>
