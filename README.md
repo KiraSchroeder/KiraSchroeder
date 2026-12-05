@@ -4,12 +4,11 @@
 
 ## ABOUT
 
-> IT in Multimedia student. Nu-metal in the headphones, code in the editor.
+> IT in Multimedia student.
 
 - 🎓 **Studying:** Game Development (IT in Multimedia)
 - 🐧 **Setup:** Linux Mint, VSCode, Git
 - 📜 **Certified:** Scrum, Team-building
-- 🎧 **On repeat:** Nu-Metal
 
 ## STACK
 
