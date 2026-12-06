@@ -19,6 +19,7 @@
 
 ## STACK
 
+<img src="https://skillicons.dev/icons?i=python,java,cs,rust,js,html,css" alt="Tech icons" />
 <img src="https://skillicons.dev/icons?i=vscode,unity,tauri,git,github,ps,ai,blender,linux,windows" alt="Tech icons" />
 
 <img src="https://img.shields.io/badge/Oracle%20SQL-0b0614?style=for-the-badge&logo=oracle&logoColor=ff4fd8" alt="Oracle SQL" />
